@@ -742,10 +742,6 @@ section[id] {
   border-radius: var(--radius-md);
 }
 
-.project-card--cleanup {
-  grid-column: span 2;
-}
-
 /* Top of a screenshot, same crop on every card */
 .project-card__thumb {
   width: 100%;
@@ -1248,10 +1244,6 @@ section[id] {
 
   .contact__link {
     font-size: 1.1rem;
-  }
-
-  .project-card--cleanup {
-    grid-column: auto;
   }
 
   .chip--stat {

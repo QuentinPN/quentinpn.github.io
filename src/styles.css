@@ -1104,9 +1104,11 @@ section[id] {
   transform: translateY(16px);
 }
 
-/* The hero is on screen at load: a short entrance instead of the observer */
+/* The hero is on screen at load: a short entrance instead of the observer.
+   `backwards`, not `both`: once finished the animation lets go of the element,
+   otherwise Chrome can keep the first frame painted (hero stuck faded on first load). */
 .reveal .hero [data-reveal] {
-  animation: rise 700ms var(--ease-out) both;
+  animation: rise 700ms var(--ease-out) backwards;
 }
 
 .reveal .hero [data-reveal]:nth-child(2) {
@@ -1117,6 +1119,11 @@ section[id] {
   from {
     opacity: 0;
     transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 

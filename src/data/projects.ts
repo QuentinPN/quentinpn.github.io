@@ -1,7 +1,8 @@
 import type { ParseKeys } from 'i18next';
 import type { LucideIcon } from 'lucide-react';
-import { Clapperboard, LayoutDashboard, PackageX, PawPrint, Terminal } from 'lucide-react';
+import { Clapperboard, Headset, LayoutDashboard, PackageX, PawPrint, Terminal } from 'lucide-react';
 import hubShot from '../assets/projects/hub.webp';
+import openhotlineShot from '../assets/projects/openhotline.webp';
 import requestShot from '../assets/projects/request.webp';
 import uninstallerShot from '../assets/projects/uninstaller.webp';
 
@@ -50,6 +51,15 @@ export const featuredProjects: FeaturedProject[] = [
 ];
 
 export const projects: Project[] = [
+  {
+    id: 'openhotline',
+    name: 'OpenHotline',
+    icon: Headset,
+    descriptionKey: 'projects.items.openhotline.description',
+    stack: ['TypeScript', 'Asterisk', 'WebRTC', 'PostgreSQL', 'Tauri', 'Android'],
+    repo: 'https://github.com/QuentinPN/openhotline',
+    thumbnail: { src: openhotlineShot, width: 1400, height: 875, altKey: 'projects.items.openhotline.thumbAlt' },
+  },
   {
     id: 'hub',
     name: 'Hub',

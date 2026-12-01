@@ -48,6 +48,10 @@
         "description": "Roles and per-school isolation enforced by the API, each application pushed to Salesforce as a Lead over OAuth 2.0 with PKCE, Zod schemas shared by front end and API, OpenAPI 3.1 docs, bilingual interface.",
         "coverAlt": "Admissions Hub application list: counters by status, school filter and Salesforce sync state."
       },
+      "openhotline": {
+        "description": "Self-hosted phone system for support hotlines: one SIP line rings as many agents as needed, in the browser, on Windows and Android, with live supervision and monthly reports.",
+        "thumbAlt": "Incoming call in OpenHotline: caller details, priority client and call log."
+      },
       "pokefeet": {
         "description": "Web game: guess the Pokémon from its footprint, one puzzle a day, an endless mode, and hints that unlock as you keep guessing."
       },

@@ -48,6 +48,10 @@
         "description": "Rôles et isolation par école imposés par l'API, envoi de chaque candidature en Lead via OAuth 2.0 avec PKCE, schémas Zod partagés entre le front et l'API, documentation OpenAPI 3.1, interface bilingue.",
         "coverAlt": "Liste des candidatures d'Admissions Hub : compteurs par statut, filtre par école et état de synchronisation Salesforce."
       },
+      "openhotline": {
+        "description": "Standard téléphonique de hotline auto-hébergé : une seule ligne SIP fait sonner autant d'agents que nécessaire, sur navigateur, Windows et Android, avec supervision en direct et rapports mensuels.",
+        "thumbAlt": "Appel entrant dans OpenHotline : fiche de l'appelant, client prioritaire et historique des appels."
+      },
       "pokefeet": {
         "description": "Jeu web : deviner un Pokémon à partir de son empreinte, un quiz par jour, un mode infini et des indices qui se dévoilent au fil des essais."
       },
